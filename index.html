@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshitha Upati | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">JU<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas"></canvas>
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">👋 Hello, I'm</p>
+      <h1 class="hero-name reveal">Joshitha <span class="gradient-text">Upati</span></h1>
+      <div class="hero-typed reveal">
+        <span>I'm a </span>
+        <span class="typed" id="typed"></span>
+        <span class="blink">|</span>
+      </div>
+      <p class="hero-desc reveal">3rd Year Data Science Student passionate about solving real-world problems through code, data & creativity.</p>
+      <div class="hero-btns reveal">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Hire Me</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://www.linkedin.com/in/joshitha-upati-65025a349/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/JOSH-ITHA" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://leetcode.com/u/l6pa3Nb5w0/" target="_blank" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+        <a href="mailto:upatijoshitha@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-mouse"><span></span></div>
+      <p>Scroll down</p>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get to know me</span>
+        <h2>About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="avatar-wrap">
+            <div class="avatar">JU</div>
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring ring2"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="count" data-target="2">0</span><span class="plus">+</span>
+              <p>Projects</p>
+            </div>
+            <div class="stat-card">
+              <span class="count" data-target="1">0</span>
+              <p>Internship</p>
+            </div>
+            <div class="stat-card">
+              <span class="count" data-target="12">0</span><span class="plus">+</span>
+              <p>Skills</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-body reveal">
+          <h3>Data Science Student & Full-Stack Enthusiast</h3>
+          <p>I'm <strong>Joshitha Upati</strong>, a passionate 3rd-year B.Tech student in Data Science. I thrive at the intersection of data analytics and software development, always seeking to build meaningful, real-world solutions.</p>
+          <p>I completed an internship at <strong>GenZ AI Course</strong> focusing on Java development, where I delivered 2 complete projects. I also serve as the <strong>Development Team Coordinator for my college's ACM Club</strong>, leading tech initiatives and empowering fellow students.</p>
+          <p>When I'm not building projects, I'm sharpening my problem-solving skills on <strong>LeetCode</strong> and exploring <strong>cloud computing</strong> technologies.</p>
+          <div class="about-tags">
+            <span><i class="fas fa-map-marker-alt"></i> India</span>
+            <span><i class="fas fa-graduation-cap"></i> B.Tech Data Science</span>
+            <span><i class="fas fa-users"></i> ACM Club Coordinator</span>
+            <span><i class="fas fa-cloud"></i> Cloud Learner</span>
+            <span><i class="fas fa-microphone"></i> Confident Speaker</span>
+          </div>
+          <a href="mailto:upatijoshitha@gmail.com" class="btn btn-primary mt-1">Let's Connect</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I know</span>
+        <h2>Skills & <span class="gradient-text">Technologies</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="tab-wrapper reveal">
+        <div class="tabs">
+          <button class="tab active" data-tab="languages">💻 Languages</button>
+          <button class="tab" data-tab="webdata">🌐 Web & Data</button>
+          <button class="tab" data-tab="tools">🛠️ Tools</button>
+          <button class="tab" data-tab="soft">🤝 Soft Skills</button>
+        </div>
+        <div class="tab-panels">
+          <!-- Languages -->
+          <div class="tab-panel active" id="tab-languages">
+            <div class="skills-grid">
+              <div class="skill-card reveal">
+                <div class="sk-icon java"><i class="fab fa-java"></i></div>
+                <div class="sk-info">
+                  <span>Java</span>
+                  <div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div>
+                </div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon python"><i class="fab fa-python"></i></div>
+                <div class="sk-info">
+                  <span>Python</span>
+                  <div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div>
+                </div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon cpp"><i class="fas fa-code"></i></div>
+                <div class="sk-info">
+                  <span>C++</span>
+                  <div class="sk-bar"><div class="sk-fill" style="--w:70%"></div></div>
+                </div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon sql"><i class="fas fa-database"></i></div>
+                <div class="sk-info">
+                  <span>SQL</span>
+                  <div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Web & Data -->
+          <div class="tab-panel" id="tab-webdata">
+            <div class="skills-grid">
+              <div class="skill-card reveal">
+                <div class="sk-icon html"><i class="fab fa-html5"></i></div>
+                <div class="sk-info"><span>HTML5</span><div class="sk-bar"><div class="sk-fill" style="--w:85%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon css"><i class="fab fa-css3-alt"></i></div>
+                <div class="sk-info"><span>CSS3</span><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon pandas"><i class="fas fa-table"></i></div>
+                <div class="sk-info"><span>Pandas</span><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon numpy"><i class="fas fa-superscript"></i></div>
+                <div class="sk-info"><span>NumPy</span><div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon seaborn"><i class="fas fa-chart-area"></i></div>
+                <div class="sk-info"><span>Seaborn</span><div class="sk-bar"><div class="sk-fill" style="--w:75%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon matplotlib"><i class="fas fa-chart-line"></i></div>
+                <div class="sk-info"><span>Matplotlib</span><div class="sk-bar"><div class="sk-fill" style="--w:78%"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <!-- Tools -->
+          <div class="tab-panel" id="tab-tools">
+            <div class="skills-grid">
+              <div class="skill-card reveal">
+                <div class="sk-icon git"><i class="fab fa-git-alt"></i></div>
+                <div class="sk-info"><span>Git</span><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon github"><i class="fab fa-github"></i></div>
+                <div class="sk-info"><span>GitHub</span><div class="sk-bar"><div class="sk-fill" style="--w:80%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon excel"><i class="fas fa-file-excel"></i></div>
+                <div class="sk-info"><span>Excel Advanced</span><div class="sk-bar"><div class="sk-fill" style="--w:82%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon powerbi"><i class="fas fa-chart-pie"></i></div>
+                <div class="sk-info"><span>Power BI</span><div class="sk-bar"><div class="sk-fill" style="--w:78%"></div></div></div>
+              </div>
+              <div class="skill-card reveal">
+                <div class="sk-icon cloud"><i class="fas fa-cloud"></i></div>
+                <div class="sk-info"><span>Cloud Computing</span><div class="sk-bar"><div class="sk-fill" style="--w:55%"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <!-- Soft Skills -->
+          <div class="tab-panel" id="tab-soft">
+            <div class="soft-grid">
+              <div class="soft-card reveal"><i class="fas fa-comments"></i><span>Confident Speaker</span></div>
+              <div class="soft-card reveal"><i class="fas fa-users-cog"></i><span>Team Leadership</span></div>
+              <div class="soft-card reveal"><i class="fas fa-lightbulb"></i><span>Problem Solving</span></div>
+              <div class="soft-card reveal"><i class="fas fa-calendar-check"></i><span>Event Coordination</span></div>
+              <div class="soft-card reveal"><i class="fas fa-sync-alt"></i><span>Adaptability</span></div>
+              <div class="soft-card reveal"><i class="fas fa-clock"></i><span>Time Management</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've built</span>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="proj-header">
+            <div class="proj-icon quiz"><i class="fas fa-question-circle"></i></div>
+            <div class="proj-links">
+              <a href="https://github.com/JOSH-ITHA" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Quiz Application</h3>
+          <p>A fully interactive quiz app built with Java frameworks featuring dynamic question loading, score tracking, timer, and a polished UI for engaging learning experiences.</p>
+          <div class="proj-tech">
+            <span>Java</span><span>Java Frameworks</span><span>OOP</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-header">
+            <div class="proj-icon dashboard"><i class="fas fa-chart-bar"></i></div>
+            <div class="proj-links">
+              <a href="https://github.com/JOSH-ITHA" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Sales Management Dashboard</h3>
+          <p>An interactive analytics dashboard visualizing sales KPIs, revenue trends, and regional performance metrics. Designed for data-driven business decisions.</p>
+          <div class="proj-tech">
+            <span>Power BI</span><span>Excel</span><span>SQL</span><span>Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal featured">
+          <div class="proj-badge">⭐ Internship</div>
+          <div class="proj-header">
+            <div class="proj-icon java-proj"><i class="fab fa-java"></i></div>
+            <div class="proj-links">
+              <a href="https://github.com/JOSH-ITHA" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Java Projects @ GenZ AI</h3>
+          <p>Two production-grade Java applications developed during my internship at GenZ AI Course. Applied core Java principles and frameworks to deliver real-world software solutions.</p>
+          <div class="proj-tech">
+            <span>Java</span><span>Frameworks</span><span>GenZ AI</span>
+          </div>
+        </div>
+
+      </div>
+      <div class="text-center reveal mt-2">
+        <a href="https://github.com/JOSH-ITHA" target="_blank" class="btn btn-outline">
+          <i class="fab fa-github"></i> More on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My journey</span>
+        <h2>Experience & <span class="gradient-text">Activities</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fas fa-briefcase"></i></div>
+          <div class="tl-card">
+            <div class="tl-head">
+              <div>
+                <h3>Java Developer Intern</h3>
+                <span class="tl-org">GenZ AI Course</span>
+              </div>
+              <span class="tl-date">2024</span>
+            </div>
+            <p>Built 2 complete Java projects during my internship. Worked with Java frameworks, practised OOP design patterns, and followed the full software development lifecycle.</p>
+            <div class="tl-tags"><span>Java</span><span>Frameworks</span><span>OOP</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fas fa-users"></i></div>
+          <div class="tl-card">
+            <div class="tl-head">
+              <div>
+                <h3>Development Team Coordinator</h3>
+                <span class="tl-org">ACM Club — College</span>
+              </div>
+              <span class="tl-date">2024 – Present</span>
+            </div>
+            <p>Leading the Development Team in ACM Club. Organising technical workshops, hackathons, mentoring students, and driving collaborative software projects.</p>
+            <div class="tl-tags"><span>Leadership</span><span>Coordination</span><span>Mentoring</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fas fa-laptop-code"></i></div>
+          <div class="tl-card">
+            <div class="tl-head">
+              <div>
+                <h3>Competitive Programmer</h3>
+                <span class="tl-org">LeetCode</span>
+              </div>
+              <span class="tl-date">Ongoing</span>
+            </div>
+            <p>Consistently solving algorithm and data structure problems on LeetCode. Focused on arrays, strings, dynamic programming, trees, and graphs to build strong problem-solving muscle.</p>
+            <div class="tl-tags"><span>DSA</span><span>Algorithms</span><span>Problem Solving</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Academic background</span>
+        <h2>Edu<span class="gradient-text">cation</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <div class="edu-body">
+            <h3>B.Tech — Data Science</h3>
+            <p class="edu-inst">College (Currently Pursuing)</p>
+            <p class="edu-yr">3rd Year &nbsp;|&nbsp; 2022 – 2026</p>
+            <p>Studying core subjects including data structures, machine learning, statistics, database management, and software engineering. Active coordinator of the college ACM Club's Development Team.</p>
+            <div class="edu-highlights">
+              <span><i class="fas fa-star"></i> ACM Club Coordinator</span>
+              <span><i class="fas fa-code"></i> Active on LeetCode</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's talk</span>
+        <h2>Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="contact-intro">I'm open to internships, projects, collaborations, and interesting conversations. Drop me a message — I'd love to hear from you!</p>
+          <div class="contact-links">
+            <a href="mailto:upatijoshitha@gmail.com" class="clink">
+              <div class="clink-icon email"><i class="fas fa-envelope"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">Email</span>
+                <span class="clink-val">upatijoshitha@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/joshitha-upati-65025a349/" target="_blank" class="clink">
+              <div class="clink-icon lnk"><i class="fab fa-linkedin-in"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">LinkedIn</span>
+                <span class="clink-val">joshitha-upati-65025a349</span>
+              </div>
+            </a>
+            <a href="https://github.com/JOSH-ITHA" target="_blank" class="clink">
+              <div class="clink-icon ghb"><i class="fab fa-github"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">GitHub</span>
+                <span class="clink-val">JOSH-ITHA</span>
+              </div>
+            </a>
+            <a href="https://leetcode.com/u/l6pa3Nb5w0/" target="_blank" class="clink">
+              <div class="clink-icon lcode"><i class="fas fa-code"></i></div>
+              <div class="clink-text">
+                <span class="clink-label">LeetCode</span>
+                <span class="clink-val">l6pa3Nb5w0</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-field">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">JU<span class="dot">.</span></p>
+      <p>Designed & Built by <strong>Joshitha Upati</strong> &nbsp;|&nbsp; 2026</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/joshitha-upati-65025a349/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/JOSH-ITHA" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://leetcode.com/u/l6pa3Nb5w0/" target="_blank"><i class="fas fa-code"></i></a>
+        <a href="mailto:upatijoshitha@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
